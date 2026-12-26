@@ -1,0 +1,2 @@
+export const reportActionStyle =
+  'relative isolate inline-flex min-h-11 cursor-pointer items-center justify-center rounded-full leading-none font-bold whitespace-nowrap text-ink before:pointer-events-none before:absolute before:inset-x-0 before:inset-y-[9px] before:-z-10 before:-rotate-2 before:rounded-[46%_51%_44%_49%/54%_48%_53%_46%] before:border-[1.5px] before:border-ink before:bg-white hover:before:bg-paper active:before:bg-paper focus-visible:outline-[#315BFF] focus-visible:ring-2 focus-visible:ring-white'

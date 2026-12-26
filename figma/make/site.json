@@ -1,0 +1,10 @@
+{
+  "description": "以沉浸式深色音乐视觉展示音乐伙伴项目，帮助校内外评审、教师与业界人士了解产品理念、设计进程和团队成果。",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;800;900&display=swap');
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Kingnam Bobo';
+  src: url('./assets/fonts/KingnamBobo-Nav-Bold.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@theme {
+  --color-ink: #08090b;
+  --color-panel: #111317;
+  --color-card: #17191d;
+  --color-paper: #f2f0e9;
+  --color-muted: #a0a4ac;
+  --color-brand: #315bff;
+  --color-brand-solid: #294cdf;
+  --color-acid: #d9f05b;
+  --color-line: #2c2e35;
+  --font-sans: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-nav: 'Kingnam Bobo', 'Noto Sans SC', sans-serif;
+  --radius-piece: 0.5rem;
+  --container-edition: 84rem;
+}
+
+@keyframes badge-entry {
+  0%, 52%, 100% { transform: translateY(0); }
+  26% { transform: translateY(-16px); }
+  75% { transform: translateY(-8px); }
+}
+
+@keyframes badge-wake {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  32% { transform: translateY(-7px) rotate(-3deg); }
+  65% { transform: translateY(-3px) rotate(2deg); }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--color-ink);
+    color: var(--color-paper);
+    font-size: 16px;
+  }
+
+  ::selection {
+    background: var(--color-acid);
+    color: var(--color-ink);
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
